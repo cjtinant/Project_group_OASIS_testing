@@ -1,6 +1,6 @@
 # Project Group Template
 
-Ty's edits
+My edits
 
 This repository is a template for ESIIL Project Groups.
 
